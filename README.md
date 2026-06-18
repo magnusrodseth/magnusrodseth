@@ -21,11 +21,11 @@ Developer at [Capra Consulting](https://www.capraconsulting.no/), working where 
 
 ## Links
 
-- **Website:** [magnusrodseth.com](https://magnusrodseth.com)
-- **Talks:** [presentations.magnusrodseth.com](https://presentations.magnusrodseth.com)
-- **Eden Stack:** [eden-stack.com](https://eden-stack.com)
-- **LinkedIn:** [magnus-rodseth](https://www.linkedin.com/in/magnus-rodseth/)
-- **Email:** [magnus.rodseth@gmail.com](mailto:magnus.rodseth@gmail.com)
+- 🌐 **Website:** [magnusrodseth.com](https://magnusrodseth.com)
+- 🎤 **Talks:** [presentations.magnusrodseth.com](https://presentations.magnusrodseth.com)
+- 🚀 **Eden Stack:** [eden-stack.com](https://eden-stack.com)
+- 💼 **LinkedIn:** [magnus-rodseth](https://www.linkedin.com/in/magnus-rodseth/)
+- 📧 **Email:** [magnus.rodseth@gmail.com](mailto:magnus.rodseth@gmail.com)
 
 ## GitHub stats
 
