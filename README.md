@@ -1,45 +1,39 @@
-<h1>👋🏼 &nbsp; Hei, I'm Magnus</h1>
+# Magnus Rødseth
 
-Developer at <a href="https://www.capraconsulting.no/">Capra Consulting</a>, working where <strong>agentic AI, product, and engineering</strong> meet. I build AI-native software and the tooling that lets a single developer ship and run real products.
+Developer at [Capra Consulting](https://www.capraconsulting.no/), working where agentic AI, product, and engineering meet. I build AI-native software and the tooling that lets a single developer ship and run real products.
 
-- 🤖 &nbsp; A leading voice on agentic development at Capra: production AI agents, custom Claude Skills, and MCP servers
-- 🦀 &nbsp; Rust and TypeScript, from CLIs to full-stack apps (React, Next.js, TanStack)
-- 🎓 &nbsp; MSc in Computer Science from <a href="https://www.ntnu.no/studier/msit">NTNU</a>
-- 🌐 &nbsp; <a href="https://magnusrodseth.com">magnusrodseth.com</a> &nbsp;·&nbsp; <a href="https://presentations.magnusrodseth.com">Talks</a> &nbsp;·&nbsp; <a href="https://eden-stack.com">Eden Stack</a>
+Right now I'm one of Capra's leading voices on agentic development: production AI agents, custom Claude Skills, and MCP servers.
 
-<h2>✨ &nbsp; Highlights</h2>
+## Highlights
 
-🚀 &nbsp; <strong><a href="https://eden-stack.com">Eden Stack</a></strong>: a production-ready, AI-native full-stack starter kit (web, mobile, and agents). Sole founder and builder; commercially validated through Stripe.
+- **[Eden Stack](https://eden-stack.com):** a production-ready, AI-native full-stack starter kit spanning web, mobile, and agents. Sole founder and builder; commercially validated through Stripe.
+- **1st place, Oslo Enhanced Hackathon 2026:** an autoresearch agent harness that ported a TypeScript codebase to Python, verified against a full passing test suite.
+- **[GPT Feeder](https://crates.io/crates/gpt-feeder):** a Rust CLI that feeds an entire codebase to LLMs as a single context string. [![crates.io downloads](https://img.shields.io/crates/d/gpt-feeder?style=flat-square&color=2a9d8f&label=crates.io%20downloads)](https://crates.io/crates/gpt-feeder)
+- **Kode24 "Ukas koder"** feature, and author of Capra's blog series on agentic coding.
+- **Former Partner and Head of Technology at [Junior Consulting](https://www.jrc.no/):** Norway's largest student-led consultancy, where automation and generative AI cut operating costs by roughly 90%.
 
-🥇 &nbsp; <strong>1st place at Oslo Enhanced Hackathon 2026.</strong> Built an autoresearch agent harness that ported a TypeScript codebase to Python, verified against a full passing test suite.
+## Tech
 
-🦀 &nbsp; <strong><a href="https://crates.io/crates/gpt-feeder">GPT Feeder</a></strong>: a Rust CLI that feeds an entire codebase to LLMs as a single context string. &nbsp;<a href="https://crates.io/crates/gpt-feeder"><img src="https://img.shields.io/crates/d/gpt-feeder?style=flat-square&color=2a9d8f&label=crates.io%20downloads" alt="crates.io downloads" /></a>
+- **Languages:** Rust, TypeScript, Python
+- **Web and product:** React, Next.js, TanStack, Bun
+- **AI tooling:** Claude Code, MCP, agentic workflows
+- **Infrastructure:** AWS, PostgreSQL
 
-✍️ &nbsp; Featured as <strong>Kode24's "Ukas koder"</strong>, and author of Capra's blog series on agentic coding.
+## Education
 
-👔 &nbsp; Former <strong>Partner and Head of Technology at <a href="https://www.jrc.no/">Junior Consulting</a></strong>, Norway's largest student-led consultancy, where automation and generative AI cut operating costs by roughly 90%.
+- **MSc in Computer Science**, [NTNU](https://www.ntnu.no/studier/msit)
 
-<h2>🛠️ &nbsp; Building with</h2>
+## Links
 
-Rust &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; React &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; TanStack &nbsp;·&nbsp; Bun &nbsp;·&nbsp; Claude Code, MCP, and agentic workflows &nbsp;·&nbsp; AWS &nbsp;·&nbsp; PostgreSQL
+- **Website:** [magnusrodseth.com](https://magnusrodseth.com)
+- **Talks:** [presentations.magnusrodseth.com](https://presentations.magnusrodseth.com)
+- **Eden Stack:** [eden-stack.com](https://eden-stack.com)
+- **LinkedIn:** [magnus-rodseth](https://www.linkedin.com/in/magnus-rodseth/)
+- **Email:** [magnus.rodseth@gmail.com](mailto:magnus.rodseth@gmail.com)
 
-<h2>🤝 &nbsp; Connect</h2>
-
-<a href="https://www.linkedin.com/in/magnus-rodseth/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:magnus.rodseth@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://magnusrodseth.com">Website</a>
-
-<h2>📈 &nbsp; GitHub Statistics</h2>
-
-> A large share of my work lives in private client and product repositories. The stats below count those private contributions, not just public commits.
+## GitHub stats
 
 <p>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="170" src="https://github-readme-stats.magnusrodseth.com/api?username=magnusrodseth&show_icons=true&count_private=true&theme=tokyonight" alt="Magnus Rødseth's GitHub stats" />
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="170" src="https://github-readme-stats.magnusrodseth.com/api/top-langs/?username=magnusrodseth&layout=compact&langs_count=8&theme=tokyonight" alt="Magnus Rødseth's top languages" />
-  </a>
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img height="170" src="https://github-readme-stats.magnusrodseth.com/api?username=magnusrodseth&show_icons=true&count_private=true&theme=tokyonight" alt="Magnus Rødseth's GitHub stats" /></a>
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img height="170" src="https://github-readme-stats.magnusrodseth.com/api/top-langs/?username=magnusrodseth&layout=compact&langs_count=8&hide=jupyter%20notebook,tex,mdx&theme=tokyonight" alt="Magnus Rødseth's most used languages" /></a>
 </p>
-
-<hr>
-
-🫶🏼 &nbsp; Made by <a href="https://github.com/magnusrodseth">Magnus Rødseth</a>
