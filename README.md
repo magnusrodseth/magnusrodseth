@@ -10,9 +10,9 @@ Developer at [Capra Consulting](https://www.capraconsulting.no/), working where 
 
 ## Tech
 
-- **Languages:** TypeScript, Rust, Python
+- **Languages:** TypeScript, Python, Rust
 - **Web and product:** React, Next.js, TanStack, Bun
-- **AI tooling:** Claude Code, MCP, agentic workflows
+- **AI tooling:** Claude Code, MCP, CLIs, agent skills, agentic workflows
 - **Infrastructure:** AWS, PostgreSQL
 
 ## Education
