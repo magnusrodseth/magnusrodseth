@@ -1,6 +1,6 @@
 # Magnus Rødseth
 
-AI Tech Lead at [Pureservice](https://www.pureservice.com/), where I own the AI direction of a Nordic service management platform. I build AI-native software and the tooling that lets a single developer ship and run real products.
+AI Tech Lead at [Pureservice](https://www.pureservice.com/), where I lead the technical direction for AI on a Nordic service management platform. I build AI-native software and the tooling that lets a single developer ship and run real products.
 
 ## Highlights
 
